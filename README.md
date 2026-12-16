@@ -61,6 +61,18 @@ Dependencies: Pillow + PySide6-Essentials (`pip install -r requirements.txt`).
 **Portable exe:** `.\build.ps1` → `dist\SnapScale.exe` (single file, copy anywhere;
 you can also drag an image file onto it).
 
+**Linux:** all three editions run as-is — Python needs a venv with
+`requirements.txt` (Tk edition additionally needs your distro's Tk bindings,
+e.g. `python3-tk` / `tk`; the Qt edition only needs PySide6):
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python snapscale_qt.py photo.jpg   # or snapscale.py (Tk)
+```
+
+Verified on Omarchy/Arch: 34 pipeline unit tests pass; C++ and Rust CLIs fit a
+565 KB noisy JPG under a 100 KB target; both GUIs launch under XWayland.
+
 **CLI editions:**
 
 ```bash

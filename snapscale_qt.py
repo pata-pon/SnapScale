@@ -1779,6 +1779,8 @@ class MainWindow(QMainWindow):
     # ---------- frameless helpers ----------
     def _apply_dwm_corner(self):
         # Windows 11: ask DWM for native rounded corners + themed border.
+        if sys.platform != "win32":
+            return
         try:
             import ctypes
             hwnd = int(self.winId())

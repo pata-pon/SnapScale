@@ -8,3 +8,4 @@ cpp/snapscale
 *.pdb
 rust/target/
 snapscale_settings.json
+.venv/
