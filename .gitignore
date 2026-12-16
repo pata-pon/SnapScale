@@ -1,0 +1,10 @@
+# Build artifacts (rebuild with build.ps1 / cargo / g++)
+dist/
+build/
+__pycache__/
+*.pyc
+cpp/*.exe
+cpp/snapscale
+*.pdb
+rust/target/
+snapscale_settings.json

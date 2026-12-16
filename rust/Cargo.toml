@@ -1,0 +1,16 @@
+[package]
+name = "snapscale"
+version = "2.0.0"
+edition = "2021"
+description = "Fit an image under a maximum file size, keeping its aspect ratio (CLI edition)"
+license = "MIT"
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "bmp", "gif"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
