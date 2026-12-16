@@ -9,7 +9,22 @@ rounded squircle controls, matching dropdown and bloom color-picker sheets
 (custom titlebar: drag to move, double-click to maximize, edge-drag to resize).
 No install, no web browser, no Electron.
 
-![SnapScale demo](assets/sample.png)
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="assets/screenshots/01-light.png" width="560" alt="SnapScale in light mode, Dimensions"></td>
+    <td><img src="assets/screenshots/03-dark.png" width="560" alt="SnapScale in dark mode"></td>
+  </tr>
+  <tr>
+    <td align="center">Light mode</td>
+    <td align="center">Dark mode</td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/screenshots/02-target-file-size.png" width="760" alt="Fit-to-file-size mode: 250 KB max, JPG, Balanced strategy"></p>
+
+<p align="center"><img src="assets/screenshots/04-color-picker.png" width="300" alt="Bloom color picker"></p>
 
 ## The three editions
 
